@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Próxima etapa</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: 24px;
+            background: linear-gradient(135deg, #1b0a2f, #05030a);
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+        .card {
+            width: min(92vw, 480px);
+            padding: 24px;
+            border-radius: 24px;
+            background: rgba(255,255,255,0.08);
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            backdrop-filter: blur(10px);
+        }
+        h1 { margin-top: 0; font-size: 28px; }
+        p { color: #e8e8e8; line-height: 0.5; 
+            font-size:20px;}
+    
+        .resumo {
+            margin: 25px 0 20px;
+            padding: 14px;
+            border-radius: 14px;
+            background: rgba(255,255,255,0.1);
+        }
+        .botao {
+            display: inline-block;
+            padding: 10px 16px;
+            border-radius: 999px;
+            background: #ff4d8d;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Yep!!!!!.</h1>
+        <p>combinado então</p>
+        <div class="resumo" id="resumo"></div>
+        <a class="botao" href="index.html">Voltar ao início</a>
+    </div>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const data = params.get('data') || 'Não definida';
+        const hora = params.get('hora') || 'Não definida';
+        const comida = params.get('comida') || 'Não definida';
+        document.getElementById('resumo').innerHTML = `
+            <strong>Data:</strong> ${data}<br>
+            <strong>Horário:</strong> ${hora}<br>
+            <strong>Comida:</strong> ${comida}
+        `;
+    </script>
+</body>
+</html>
+        

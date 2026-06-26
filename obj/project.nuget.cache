@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "sSjepkBSrRw=",
+  "success": true,
+  "projectFilePath": "F:\\backup jhon\\Nova pasta\\bglh\\bglh.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Joselio\\.nuget\\packages\\microsoft.win32.systemevents\\10.0.9\\microsoft.win32.systemevents.10.0.9.nupkg.sha512",
+    "C:\\Users\\Joselio\\.nuget\\packages\\system.drawing.common\\10.0.9\\system.drawing.common.10.0.9.nupkg.sha512"
+  ],
+  "logs": []
+}

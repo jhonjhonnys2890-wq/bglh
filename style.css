@@ -1,0 +1,174 @@
+h1 {
+    color: #7B0000;
+    font-size: 65px;
+    position: absolute;
+    top: 10px;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 0;
+    text-shadow: 2px 2px 10px #7B0000;
+    text-align: center;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+}
+
+h2 {
+    color: #7B0000;
+    font-size: 55px;
+    position: absolute;
+    top: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    text-shadow: 2px 2px 10px #7B0000;
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+}
+
+html, body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    background-image: url('fundo.jpg?v=2');
+    background-color: #111;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+    min-height: 100vh;
+    width: 100%;
+    height: 100vh;
+}
+
+#btnSim, #btnNao {
+    position: absolute;
+    bottom: 20px;
+    padding: 12px 22px;
+    font-size: 18px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: Optima, sans-serif;
+    transition: transform 0.2s ease;
+    z-index: 20;
+    min-width: 80px;
+    max-width: 120px;
+    box-sizing: border-box;
+}
+
+#btnSim {
+    left: 12%;
+}
+
+#btnNao {
+    right: 12%;
+}
+
+@media (min-width: 769px) {
+    body {
+        background-image: url('fundo-pc.jpg?v=2');
+    }
+
+    #btnSim, #btnNao {
+        padding: 12px 30px;
+    }
+
+    #btnSim {
+        left: 30%;
+    }
+
+    #btnNao {
+        right: 30%;
+    }
+}
+
+@media (max-width: 768px) {
+    #btnSim, #btnNao {
+        width: auto;
+        min-width: 100px;
+    }
+
+    #btnSim {
+        left: 8%;
+    }
+
+    #btnNao {
+        right: 8%;
+    }
+
+    .tela {
+        max-height: 100vh;
+        overflow: hidden;
+    }
+
+    body::-webkit-scrollbar {
+        display: none;
+    }
+    body {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+    }
+}
+
+#btnSim {
+    background-color: #ff0037;
+    color: white;
+}
+
+#btnNao {
+    background-color: #3366ff;
+    color: white;
+}
+
+.tela {
+    position: relative;
+    width: 100%;
+    height: 100dvh;
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.coracoes-container {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 5;
+}
+
+.flutuante {
+    position: absolute;
+    bottom: -120px;
+    animation: subirImagem linear forwards;
+    pointer-events: none;
+    z-index: 5;
+    filter: drop-shadow(0 0 10px rgba(255, 105, 180, 0.6));
+}
+
+@keyframes subirImagem {
+    0% {
+        transform: translateY(0) translateX(0) scale(0.4) rotate(-8deg);
+        opacity: 0;
+    }
+    15% {
+        opacity: 1;
+        transform: translateY(-60px) translateX(0) scale(0.9) rotate(5deg);
+    }
+    70% {
+        opacity: 1;
+        transform: translateY(var(--altura)) translateX(calc(var(--sway) * 0.5)) scale(1.05) rotate(-6deg);
+    }
+    100% {
+        transform: translateY(var(--altura)) translateX(var(--sway)) scale(0.95) rotate(4deg);
+        opacity: 0;
+    }
+}
